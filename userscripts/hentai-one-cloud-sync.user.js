@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hentai-One Cloud Favorites Sync
 // @namespace    https://github.com/Humberat2000/manga-bookshelf
-// @version      2.0.0
+// @version      2.0.1
 // @description  Sync Hentai-One favorites to one shared Supabase bookshelf without account login.
 // @match        https://ch.hentai-one.com/*
 // @run-at       document-idle
@@ -12,7 +12,7 @@
   'use strict';
 
   const SUPABASE_URL = 'https://geztizgqhdhxnbbbxbtm.supabase.co';
-  const SUPABASE_KEY = 'sb_publishable_DgwOnSfiYY5o9XVAh1kaMQ_VuOXKtX2';
+  const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdlenRpemdxaGRoeG5iYmJ4YnRtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM1MTc3NjIsImV4cCI6MjEwOTA5Mzc2Mn0.yk2TliVe0WSDjSAJoJomAaeECG_3xWORZaAVCmlRP-k';
   const TABLE = '/rest/v1/user_bookshelves';
   // This is the existing row ID. All devices use this one shared bookshelf.
   const BOOKSHELF_ID = '0a540b66-c99a-4fda-8c90-32a2120e13ae';
